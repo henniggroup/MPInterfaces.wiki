@@ -13,7 +13,7 @@ have to do is run the following as a script or interactive (ipython) session:
 
    import os
 
-   from twod_materials.stability.startup import relax
+   from mpinterfaces.mat2d.stability.startup import relax
 
 
    os.chdir('MoS2')
