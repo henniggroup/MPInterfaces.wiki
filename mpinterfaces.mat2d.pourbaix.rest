@@ -31,3 +31,6 @@ and you should have a plot named ``MoS2_1e-3.pdf``. ``ion_concentration`` is in
 Molar, and should generally be somewhere between 1e-8 and 1.
 
 |Pourbaix|
+
+.. _this paper: http://journals.aps.org/prb/abstract/10.1103/PhysRevB.85.235438
+.. |Pourbaix| image:: https://s3.amazonaws.com/mashton/MoS2_0.001.png
