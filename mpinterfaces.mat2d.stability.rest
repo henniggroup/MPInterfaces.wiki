@@ -1,4 +1,4 @@
-The functions in ``stability`` exist to understand a 2D material' most basic properties: its structure and thermodynamic stability. In essentially every case, these are the first things you should look at for your 2D material since they're highly important and relatively cheap to calculate compared with, say, electronic properties. Currently, this module doesn't contain any functions that have to do with phonons or dynamical stability, but nobody likes running those calculations anyway, right?
+The functions in ``mat2d.stability`` exist to understand a 2D material's most basic properties: its structure and thermodynamic stability. In essentially every case, these are the first things you should look at for your 2D material since they're highly important and relatively cheap to calculate compared with, say, electronic properties. Currently, this module doesn't contain any functions that have to do with phonons or dynamical stability, but nobody likes running those calculations anyway, right?
 
 Running a basic relaxation
 --------------------------
